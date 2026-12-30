@@ -7,10 +7,20 @@ Auteurs : Lydia MENDJOUR, Abir OUADHOUR.
 
 Modèle final : SVM à noyau RBF. Sur le jeu de test : AUC 0,852, F1 0,588, rappel 74 %, précision 49 %.
 
-![Application web](rapport/figures/11_application_a.png)
+**Site en ligne : https://lydiamendjour-git.github.io/projet-qualite-vin/**
 
-L'application « Le verre et la note » remplit un verre selon la probabilité que le vin soit bon. Elle explique son verdict,
-propose de deviner la note d'un vin mystère, et existe en français et en anglais, en mode sombre et en mode clair.
+![Page d'accueil du site](rapport/figures/11_application_a.png)
+
+Le site « Le verre et la note » a six pages :
+
+- **Accueil** : un verre se remplit au fil du défilement et raconte le projet en quatre chiffres.
+- **Dégustation** : on règle les onze mesures, on verse le vin, puis la note apparaît avec un commentaire personnalisé.
+- **Vins mystères** : cinq vrais vins à deviner, contre le modèle.
+- **Les données**, **Le modèle** et **Le projet** : les résultats, expliqués simplement.
+
+Il existe en français et en anglais, en mode sombre et en mode clair. Le calcul se fait dans le navigateur, sans serveur.
+
+![La note révélée](rapport/figures/11_application_c.png)
 
 ## Contenu
 
@@ -21,7 +31,8 @@ propose de deviner la note d'un vin mystère, et existe en français et en angla
 | `data/` | Les deux fichiers de données |
 | `vin/` | Code réutilisable : préparation des données et modèle |
 | `modeles/` | Modèle entraîné et ses réglages |
-| `app/` | Application web |
+| `docs/` | Le site web, publié avec GitHub Pages |
+| `app/` | Serveur local (Flask) et export du modèle vers le site |
 | `tests/` | Tests unitaires |
 
 ## Lancer avec Docker
@@ -37,10 +48,11 @@ Ouvrir ensuite http://localhost:5000.
     source .venv/bin/activate        # Windows : .venv\Scripts\activate
     pip install -r requirements-dev.txt
 
-    python -m app.app                # application web sur http://localhost:5000
+    python -m app.app                # site et API sur http://localhost:5000
     python -m pytest                 # tests
     jupyter notebook notebook/projet_qualite_vin.ipynb
     python -m vin.modele             # réentraîner le modèle
+    python -m app.exporter           # mettre à jour les données du site
 
 ## Interroger l'application par programme
 
@@ -50,3 +62,5 @@ Ouvrir ensuite http://localhost:5000.
 ## Données
 
 Cortez et al., Wine Quality, UCI Machine Learning Repository : https://archive.ics.uci.edu/ml/datasets/Wine+Quality
+
+Les photos du site viennent de Pexels et de Wikimedia Commons : auteurs et licences sur la page « Le projet ».

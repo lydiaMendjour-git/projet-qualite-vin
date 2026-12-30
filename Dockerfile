@@ -6,7 +6,7 @@ COPY data data
 COPY modeles modeles
 COPY vin vin
 COPY app app
-COPY rapport/resultats.json rapport/resultats.json
+COPY docs docs
 RUN useradd --create-home vin
 USER vin
 EXPOSE 5000

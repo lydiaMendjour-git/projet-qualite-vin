@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Le modèle</title>
+<meta name="description" content="Prédire si un vin est bon à partir de ses mesures : projet de Machine Learning de Lydia MENDJOUR et Abir OUADHOUR.">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><path d='M8 3h16c2 10-2 15-7 16v8h5v2H10v-2h5v-8C10 18 6 13 8 3z' fill='%23a3213f'/></svg>">
+<link rel="stylesheet" href="style.css">
+</head>
+<body data-type="rouge">
+<script>document.documentElement.dataset.mode=(()=>{try{return localStorage.getItem("mode")}catch{}})()||(matchMedia("(prefers-color-scheme: light)").matches?"clair":"sombre")</script>
+<header id="entete"></header>
+<main>
+<section class="photo"><img src="photos/modele.jpg" alt=""><div><h1 data-en="Five candidates, one winner">Cinq candidats, un gagnant</h1><p class="chapo" data-en="Five models learned from the same wines. The SVM won in cross-validation.">Cinq modèles ont appris sur les mêmes vins. Le SVM est arrivé premier en validation croisée.</p></div></section>
+<section class="bande deux"><div><h2 data-en="Who ranks best?">Qui classe le mieux ?</h2><p class="chapo" data-en="AUC measures how well a model ranks a good wine above another. 0.5 is chance, 1 is perfect. On the test set, k-NN and SVM are tied; the SVM was chosen beforehand, by cross-validation.">L'AUC mesure la capacité à placer un bon vin devant un autre. 0,5 : le hasard. 1 : la perfection. Sur le test, k-NN et SVM sont à égalité ; le SVM a été choisi avant, en validation croisée.</p></div>
+ <ol class="lignes modeles monte" id="modeles"></ol></section>
+<section class="bande fonce"><div class="preuves monte"><figure><div class="points" id="p-rappel"></div><figcaption><b id="t-rappel"></b><span data-en="are found by the model.">sont retrouvés par le modèle.</span></figcaption></figure>
+ <figure><div class="points" id="p-precision"></div><figcaption><b id="t-precision"></b><span data-en="called good really are.">annoncés bons le sont vraiment.</span></figcaption></figure></div></section>
+<section class="bande deux"><div><h2 data-en="It hesitates between 6 and 7">Il hésite entre 6 et 7</h2><p class="chapo" data-en="Share of wines called good, by their real score. Mistakes cluster at the border, where wines are most alike.">La part des vins annoncés bons, selon leur vraie note. Les erreurs se concentrent à la frontière, là où les vins se ressemblent le plus.</p></div>
+ <div class="monte"><div class="colonnes" id="erreurs"></div><div class="pieds" id="erreurs-pieds"></div></div></section>
+<section class="bande fonce deux inverse"><div><h2 data-en="What it looks at">Ce qu'il regarde</h2><p class="chapo" data-en="Shuffle one measurement and see how much AUC the model loses. Density, alcohol and sugar are linked, so read their importance together.">On mélange une mesure au hasard et on regarde combien d'AUC le modèle perd. Densité, alcool et sucre sont liés : leur importance se lit ensemble.</p></div>
+ <ol class="lignes monte" id="importance"></ol></section>
+</main>
+<footer id="pied"></footer>
+<script src="js/donnees.js"></script>
+<script src="js/moteur.js"></script>
+<script src="js/commun.js"></script>
+<script src="js/modele-page.js"></script>
+</body>
+</html>

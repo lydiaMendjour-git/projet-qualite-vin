@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Dégustation</title>
+<meta name="description" content="Prédire si un vin est bon à partir de ses mesures : projet de Machine Learning de Lydia MENDJOUR et Abir OUADHOUR.">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><path d='M8 3h16c2 10-2 15-7 16v8h5v2H10v-2h5v-8C10 18 6 13 8 3z' fill='%23a3213f'/></svg>">
+<link rel="stylesheet" href="style.css">
+</head>
+<body data-type="rouge">
+<script>document.documentElement.dataset.mode=(()=>{try{return localStorage.getItem("mode")}catch{}})()||(matchMedia("(prefers-color-scheme: light)").matches?"clair":"sombre")</script>
+<header id="entete"></header>
+<main>
+<h1 class="cache" data-en="Tasting">Dégustation</h1>
+<section class="scene">
+ <div class="table"><div class="verre" id="verre"></div>
+  <div role="status"><p class="geant pourcent" style="color:inherit"><span id="pourcent">?</span><small> %</small></p><h2 id="verdict"></h2><p class="rang" id="rang" hidden></p><p id="phrase"></p></div>
+  <button type="button" class="fort grand" id="verser" data-en="Pour and reveal the score">Verser et révéler la note</button></div>
+ <form id="reglages" autocomplete="off">
+  <div class="barre"><fieldset class="types"><legend class="cache" data-en="Wine type">Type de vin</legend>
+   <label><input type="radio" name="type" value="rouge" id="t-rouge" checked><span data-en="Red">Rouge</span></label><label><input type="radio" name="type" value="blanc" id="t-blanc"><span data-en="White">Blanc</span></label></fieldset>
+   <button type="button" id="hasard" data-en="Random">Au hasard</button><button type="button" id="typique" data-en="Typical wine">Vin typique</button></div>
+  <p class="alerte" id="alerte" role="alert" hidden></p>
+  <div class="groupes" id="groupes"></div>
+ </form>
+</section>
+<section class="bande fonce commentaire" id="commentaire" hidden>
+ <div><h2 data-en="The sommelier&#x27;s word">Le mot du sommelier</h2><p class="chapo" id="mot"></p><ul class="avis" id="avis-mesures"></ul><div class="conseil"><p id="conseil"></p><button type="button" id="essayer" data-en="Try this setting">Essayer ce réglage</button></div></div>
+ <div><h3 style="margin-bottom:18px" data-en="What drives the score">Ce qui pèse dans la note</h3><ol class="lignes" id="effets"></ol><p class="doux" style="margin-top:18px" id="note-effets"></p></div>
+</section>
+<dialog id="scene-surprise" aria-labelledby="s-verdict"><div><div class="verre" id="grand-verre"></div>
+ <div id="revele" class="carte fiche"><img src="photos/vignoble.jpg" alt=""><div class="fiche-haut"><div id="s-bouteille"></div><div><p class="geant"><span id="s-pourcent">0</span><small> %</small></p><p class="doux" data-en="chance of being a good wine">de chances d'être un bon vin</p><p class="rang" id="s-etoiles"></p></div></div><h2 id="s-verdict"></h2><p id="s-mot"></p>
+ <div class="actions"><button type="button" class="fort" id="s-suite" data-en="Understand my score">Comprendre ma note</button><button type="button" id="s-autre" data-en="Another wine">Un autre vin</button></div></div></div></dialog>
+</main>
+<footer id="pied"></footer>
+<script src="js/donnees.js"></script>
+<script src="js/moteur.js"></script>
+<script src="js/commun.js"></script>
+<script src="js/degustation.js"></script>
+</body>
+</html>

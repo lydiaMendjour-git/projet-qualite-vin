@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Le verre et la note</title>
+<meta name="description" content="Prédire si un vin est bon à partir de ses mesures : projet de Machine Learning de Lydia MENDJOUR et Abir OUADHOUR.">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><path d='M8 3h16c2 10-2 15-7 16v8h5v2H10v-2h5v-8C10 18 6 13 8 3z' fill='%23a3213f'/></svg>">
+<link rel="stylesheet" href="style.css">
+</head>
+<body data-type="rouge">
+<script>document.documentElement.dataset.mode=(()=>{try{return localStorage.getItem("mode")}catch{}})()||(matchMedia("(prefers-color-scheme: light)").matches?"clair":"sombre")</script>
+<header id="entete"></header>
+<main>
+<section class="heros"><img src="photos/accueil.jpg" alt="">
+ <div><h1 data-en="Is this wine any good?">Ce vin est-il bon ?</h1>
+ <p class="chapo" data-en="Eleven lab measurements, one model, one verdict. Compose your wine, pour it and discover the score it deserves.">Onze mesures de laboratoire, un modèle, un verdict. Composez votre vin, versez-le et découvrez la note qu'il mérite.</p>
+ <div class="actions"><a class="bouton fort grand" href="degustation.html" data-en="Compose my wine">Composer mon vin</a><a class="bouton grand" href="mystere.html" data-en="Play mystery wines">Jouer aux vins mystères</a></div></div>
+</section>
+<section class="recit"><div class="colle"><div class="verre" id="verre"></div></div>
+ <div>
+ <div class="etape" data-niveau="0.95"><p class="geant" data-compte="6497">6 497</p><h2 data-en="wines to start with">vins au départ</h2><p data-en="Portuguese red and white wines, analysed in the lab, then scored by experts.">Des vins portugais rouges et blancs, analysés en laboratoire puis notés par des experts.</p></div>
+ <div class="etape" data-niveau="0.78"><p class="geant" data-compte="5320">5 320</p><h2 data-en="after sorting">après le tri</h2><p data-en="1,177 rows were exact copies. Keeping them would have made the model&#x27;s exam unfair.">1 177 lignes étaient des copies exactes. Les garder aurait faussé l'examen du modèle.</p></div>
+ <div class="etape" data-niveau="0.19"><p class="geant" data-compte="19" data-suffixe=" %">19 %</p><h2 data-en="only are good">seulement sont bons</h2><p data-en="A good wine scores at least 7 out of 10. They are rare, so hard to spot.">Un bon vin obtient au moins 7 sur 10. Ils sont rares, donc difficiles à repérer.</p></div>
+ <div class="etape" data-niveau="0.74"><p class="geant" data-compte="74" data-suffixe=" %">74 %</p><h2 data-en="of good wines found">des bons vins retrouvés</h2><p data-en="That is what the model achieves on 1,064 wines that were not used to train it.">C'est ce que réussit le modèle sur 1 064 vins qui n'ont pas servi à l'entraîner.</p><p><a class="bouton" href="modele.html" data-en="See how it works">Voir comment il fait</a></p></div>
+ </div>
+</section>
+<section class="bande"><div class="portes">
+ <a class="porte monte" href="degustation.html" style="--d:0.00s"><h3 data-en="Compose your wine">Composez votre vin</h3><p data-en="Set it, pour it, and read the model&#x27;s verdict.">Réglez, versez, et lisez l'avis du modèle.</p><span class="cadre"><img src="photos/degustation.jpg" alt="" loading="lazy"><span class="puce"><i class="etoiles" style="--n:4.5"></i></span></span></a>
+ <a class="porte monte" href="mystere.html" style="--d:0.09s"><h3 data-en="Beat the model">Battez le modèle</h3><p data-en="Five real wines to guess.">Cinq vrais vins à deviner.</p><span class="cadre"><img src="photos/mystere.jpg" alt="" loading="lazy"><span class="puce" data-en="Good or not?">Bon ou pas ?</span></span></a>
+ <a class="porte monte" href="donnees.html" style="--d:0.18s"><h3 data-en="Explore the data">Explorez les données</h3><p data-en="What sets a good wine apart.">Ce qui distingue un bon vin.</p><span class="cadre"><img src="photos/donnees.jpg" alt="" loading="lazy"><span class="puce" data-en="5,320 wines">5 320 vins</span></span></a>
+ <a class="porte monte" href="modele.html" style="--d:0.27s"><h3 data-en="Open up the model">Ouvrez le modèle</h3><p data-en="How it decides, and where it goes wrong.">Comment il choisit, et où il se trompe.</p><span class="cadre"><img src="photos/modele.jpg" alt="" loading="lazy"><span class="puce" data-en="74% found">74 % retrouvés</span></span></a>
+</div></section>
+</main>
+<footer id="pied"></footer>
+<script src="js/donnees.js"></script>
+<script src="js/moteur.js"></script>
+<script src="js/commun.js"></script>
+<script src="js/accueil.js"></script>
+</body>
+</html>

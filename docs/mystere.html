@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Vins mystères</title>
+<meta name="description" content="Prédire si un vin est bon à partir de ses mesures : projet de Machine Learning de Lydia MENDJOUR et Abir OUADHOUR.">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><path d='M8 3h16c2 10-2 15-7 16v8h5v2H10v-2h5v-8C10 18 6 13 8 3z' fill='%23a3213f'/></svg>">
+<link rel="stylesheet" href="style.css">
+</head>
+<body data-type="blanc">
+<script>document.documentElement.dataset.mode=(()=>{try{return localStorage.getItem("mode")}catch{}})()||(matchMedia("(prefers-color-scheme: light)").matches?"clair":"sombre")</script>
+<header id="entete"></header>
+<main>
+<section class="photo"><img src="photos/mystere.jpg" alt=""><div><h1 data-en="Mystery wines">Vins mystères</h1><p class="chapo" data-en="Five real wines, already scored by experts. Guess which ones are good, and take on the model.">Cinq vrais vins, déjà notés par des experts. Devinez lesquels sont bons, et mesurez-vous au modèle.</p></div></section>
+<section class="bande"><div class="jeu"><div class="verre" id="verre"></div>
+ <div><div class="pastilles" id="pastilles" aria-hidden="true"></div><h2 id="titre"></h2><p id="avis" role="status"></p>
+ <ol class="lignes" id="mesures"></ol>
+ <div class="actions" id="choix"><button type="button" class="fort grand" data-choix="1" data-en="It&#x27;s a good wine">C'est un bon vin</button><button type="button" class="grand" data-choix="0" data-en="It isn&#x27;t">Ce n'en est pas un</button></div>
+ <button type="button" class="fort grand" id="suivant" hidden></button></div></div></section>
+</main>
+<footer id="pied"></footer>
+<script src="js/donnees.js"></script>
+<script src="js/moteur.js"></script>
+<script src="js/commun.js"></script>
+<script src="js/mystere.js"></script>
+</body>
+</html>

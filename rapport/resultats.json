@@ -1,0 +1,497 @@
+{
+  "aberrantes": {
+    "fixed acidity": {
+      "nombre": 304,
+      "part (%)": 5.7,
+      "asymétrie": 1.65
+    },
+    "volatile acidity": {
+      "nombre": 279,
+      "part (%)": 5.2,
+      "asymétrie": 1.5
+    },
+    "chlorides": {
+      "nombre": 237,
+      "part (%)": 4.5,
+      "asymétrie": 5.34
+    },
+    "sulphates": {
+      "nombre": 163,
+      "part (%)": 3.1,
+      "asymétrie": 1.81
+    },
+    "citric acid": {
+      "nombre": 143,
+      "part (%)": 2.7,
+      "asymétrie": 0.48
+    },
+    "residual sugar": {
+      "nombre": 141,
+      "part (%)": 2.7,
+      "asymétrie": 1.71
+    },
+    "pH": {
+      "nombre": 49,
+      "part (%)": 0.9,
+      "asymétrie": 0.39
+    },
+    "free sulfur dioxide": {
+      "nombre": 44,
+      "part (%)": 0.8,
+      "asymétrie": 1.36
+    },
+    "total sulfur dioxide": {
+      "nombre": 10,
+      "part (%)": 0.2,
+      "asymétrie": 0.06
+    },
+    "density": {
+      "nombre": 3,
+      "part (%)": 0.1,
+      "asymétrie": 0.67
+    },
+    "alcohol": {
+      "nombre": 1,
+      "part (%)": 0.0,
+      "asymétrie": 0.55
+    }
+  },
+  "lignes_aberrantes": 1094,
+  "selection": {
+    "alcohol": {
+      "F (ANOVA)": 924.9,
+      "Info. mutuelle": 0.099,
+      "Rang RFE": 1,
+      "Coef. L1": 1.08,
+      "Rang moyen": 1.0
+    },
+    "volatile acidity": {
+      "F (ANOVA)": 88.5,
+      "Info. mutuelle": 0.026,
+      "Rang RFE": 2,
+      "Coef. L1": -0.54,
+      "Rang moyen": 3.0
+    },
+    "density": {
+      "F (ANOVA)": 413.6,
+      "Info. mutuelle": 0.058,
+      "Rang RFE": 5,
+      "Coef. L1": 0.0,
+      "Rang moyen": 4.9
+    },
+    "chlorides": {
+      "F (ANOVA)": 109.9,
+      "Info. mutuelle": 0.048,
+      "Rang RFE": 10,
+      "Coef. L1": -0.1,
+      "Rang moyen": 5.0
+    },
+    "total sulfur dioxide": {
+      "F (ANOVA)": 23.5,
+      "Info. mutuelle": 0.024,
+      "Rang RFE": 8,
+      "Coef. L1": -0.05,
+      "Rang moyen": 6.8
+    },
+    "fixed acidity": {
+      "F (ANOVA)": 7.7,
+      "Info. mutuelle": 0.006,
+      "Rang RFE": 3,
+      "Coef. L1": 0.05,
+      "Rang moyen": 7.0
+    },
+    "sulphates": {
+      "F (ANOVA)": 6.3,
+      "Info. mutuelle": 0.012,
+      "Rang RFE": 7,
+      "Coef. L1": 0.19,
+      "Rang moyen": 7.0
+    },
+    "pH": {
+      "F (ANOVA)": 7.3,
+      "Info. mutuelle": 0.007,
+      "Rang RFE": 4,
+      "Coef. L1": 0.05,
+      "Rang moyen": 7.2
+    },
+    "residual sugar": {
+      "F (ANOVA)": 31.5,
+      "Info. mutuelle": 0.008,
+      "Rang RFE": 6,
+      "Coef. L1": 0.0,
+      "Rang moyen": 7.4
+    },
+    "citric acid": {
+      "F (ANOVA)": 14.4,
+      "Info. mutuelle": 0.025,
+      "Rang RFE": 12,
+      "Coef. L1": 0.0,
+      "Rang moyen": 8.9
+    },
+    "est_blanc": {
+      "F (ANOVA)": 27.8,
+      "Info. mutuelle": 0.0,
+      "Rang RFE": 11,
+      "Coef. L1": 0.0,
+      "Rang moyen": 9.9
+    },
+    "free sulfur dioxide": {
+      "F (ANOVA)": 0.1,
+      "Info. mutuelle": 0.005,
+      "Rang RFE": 9,
+      "Coef. L1": 0.04,
+      "Rang moyen": 10.0
+    }
+  },
+  "auc_k": {
+    "2": {
+      "Régression logistique": 0.7962031123,
+      "k-NN": 0.7841620463,
+      "Arbre de décision": 0.7824966625,
+      "Naive Bayes": 0.7880019048,
+      "SVM": 0.7811826742
+    },
+    "4": {
+      "Régression logistique": 0.8118416658,
+      "k-NN": 0.8052253804,
+      "Arbre de décision": 0.7859570699,
+      "Naive Bayes": 0.7859455351,
+      "SVM": 0.8056674412
+    },
+    "6": {
+      "Régression logistique": 0.8128174256,
+      "k-NN": 0.8119401231,
+      "Arbre de décision": 0.7836252247,
+      "Naive Bayes": 0.769074624,
+      "SVM": 0.8152822649
+    },
+    "8": {
+      "Régression logistique": 0.8140855305,
+      "k-NN": 0.8111836707,
+      "Arbre de décision": 0.7819259293,
+      "Naive Bayes": 0.7700687804,
+      "SVM": 0.8189679697
+    },
+    "10": {
+      "Régression logistique": 0.8209788459,
+      "k-NN": 0.8211355556,
+      "Arbre de décision": 0.7803234059,
+      "Naive Bayes": 0.7744486824,
+      "SVM": 0.8327261711
+    },
+    "12": {
+      "Régression logistique": 0.831726347,
+      "k-NN": 0.8270650646,
+      "Arbre de décision": 0.7818290723,
+      "Naive Bayes": 0.7767683116,
+      "SVM": 0.8463395092
+    }
+  },
+  "transformations": {
+    "Régression logistique": {
+      "StandardScaler": 0.8308974406,
+      "RobustScaler": 0.8309408071,
+      "PowerTransformer": 0.831726347
+    },
+    "k-NN": {
+      "StandardScaler": 0.825022003,
+      "RobustScaler": 0.8251242224,
+      "PowerTransformer": 0.8270650646
+    },
+    "Arbre de décision": {
+      "StandardScaler": 0.7821718818,
+      "RobustScaler": 0.7822256366,
+      "PowerTransformer": 0.7818290723
+    },
+    "Naive Bayes": {
+      "StandardScaler": 0.774645478,
+      "RobustScaler": 0.774645478,
+      "PowerTransformer": 0.7767683116
+    },
+    "SVM": {
+      "StandardScaler": 0.8436128902,
+      "RobustScaler": 0.8430632806,
+      "PowerTransformer": 0.8463395092
+    },
+    "Moyenne": {
+      "StandardScaler": 0.8112699387,
+      "RobustScaler": 0.8111998849,
+      "PowerTransformer": 0.8127456609
+    }
+  },
+  "base": {
+    "Régression logistique": {
+      "Accuracy": 0.7413065546,
+      "Précision": 0.4079176967,
+      "Rappel": 0.7992025151,
+      "F1": 0.5397177751,
+      "AUC": 0.831726347
+    },
+    "k-NN": {
+      "Accuracy": 0.8357626763,
+      "Précision": 0.6371804887,
+      "Rappel": 0.3172379419,
+      "F1": 0.4229925463,
+      "AUC": 0.8270650646
+    },
+    "Arbre de décision": {
+      "Accuracy": 0.7015902308,
+      "Précision": 0.37049531,
+      "Rappel": 0.8128824477,
+      "F1": 0.508357523,
+      "AUC": 0.7818290723
+    },
+    "Naive Bayes": {
+      "Accuracy": 0.7624534516,
+      "Précision": 0.4125175121,
+      "Rappel": 0.5972471436,
+      "F1": 0.4877020574,
+      "AUC": 0.7767683116
+    },
+    "SVM": {
+      "Accuracy": 0.7445968013,
+      "Précision": 0.410953609,
+      "Rappel": 0.8004907599,
+      "F1": 0.5430613535,
+      "AUC": 0.8463395092
+    }
+  },
+  "grid": {
+    "Régression logistique": {
+      "AUC validation": 0.8317709751,
+      "écart-type": 0.0126420281,
+      "AUC apprentissage": 0.8349256108,
+      "réglages": {
+        "C": 10,
+        "l1_ratio": 0
+      },
+      "essais": 12,
+      "durée (s)": 2.8
+    },
+    "k-NN": {
+      "AUC validation": 0.8415259913,
+      "écart-type": 0.0107781152,
+      "AUC apprentissage": 1.0,
+      "réglages": {
+        "n_neighbors": 41,
+        "weights": "distance"
+      },
+      "essais": 14,
+      "durée (s)": 4.6
+    },
+    "Arbre de décision": {
+      "AUC validation": 0.8035157846,
+      "écart-type": 0.0089011281,
+      "AUC apprentissage": 0.8270376406,
+      "réglages": {
+        "criterion": "entropy",
+        "max_depth": 4,
+        "min_samples_leaf": 120
+      },
+      "essais": 60,
+      "durée (s)": 9.5
+    },
+    "Naive Bayes": {
+      "AUC validation": 0.7797062818,
+      "écart-type": 0.0089674342,
+      "AUC apprentissage": 0.7832159484,
+      "réglages": {
+        "var_smoothing": 1.0
+      },
+      "essais": 12,
+      "durée (s)": 2.2
+    },
+    "SVM": {
+      "AUC validation": 0.8453743115,
+      "écart-type": 0.0069734423,
+      "AUC apprentissage": 0.8871158898,
+      "réglages": {
+        "C": 10,
+        "gamma": 0.03
+      },
+      "essais": 20,
+      "durée (s)": 18.8
+    }
+  },
+  "grid_vs_random": {
+    "Grid Search": {
+      "essais": 20.0,
+      "durée (s)": 18.801435228,
+      "AUC": 0.8453743115,
+      "modele__C": 10.0,
+      "modele__gamma": 0.03
+    },
+    "Random Search": {
+      "essais": 10.0,
+      "durée (s)": 9.01322984,
+      "AUC": 0.8477360775,
+      "modele__C": 1.976218934,
+      "modele__gamma": 0.0382347522
+    }
+  },
+  "choix": {
+    "validation": 0.8450409002964555,
+    "std": 0.01082808343496272,
+    "apprentissage": 0.8626989705762862,
+    "écart": 0.017658070279830684,
+    "modele": "SVM",
+    "reglages": {
+      "C": 1,
+      "gamma": 0.03
+    }
+  },
+  "seuil_1se": 0.8437560904534999,
+  "candidats": 6,
+  "seuils": {
+    "Régression logistique": [
+      0.5934479769283469,
+      0.5541463414634146
+    ],
+    "k-NN": [
+      0.283316116656205,
+      0.5575349061145883
+    ],
+    "Arbre de décision": [
+      0.5720505909185192,
+      0.517618469015796
+    ],
+    "Naive Bayes": [
+      0.38487700974466627,
+      0.4978165938864629
+    ],
+    "SVM": [
+      0.2719845620820495,
+      0.5643070787637088
+    ]
+  },
+  "test": {
+    "Régression logistique": {
+      "Accuracy": 0.7706766917,
+      "Précision": 0.4359756098,
+      "Rappel": 0.7079207921,
+      "F1": 0.5396226415,
+      "AUC": 0.8181238658
+    },
+    "k-NN": {
+      "Accuracy": 0.7866541353,
+      "Précision": 0.460815047,
+      "Rappel": 0.7277227723,
+      "F1": 0.5642994242,
+      "AUC": 0.8595541109
+    },
+    "Arbre de décision": {
+      "Accuracy": 0.7312030075,
+      "Précision": 0.38,
+      "Rappel": 0.6584158416,
+      "F1": 0.481884058,
+      "AUC": 0.7929062048
+    },
+    "Naive Bayes": {
+      "Accuracy": 0.7659774436,
+      "Précision": 0.4126394052,
+      "Rappel": 0.5495049505,
+      "F1": 0.4713375796,
+      "AUC": 0.7713525993
+    },
+    "SVM": {
+      "Accuracy": 0.8026315789,
+      "Précision": 0.487012987,
+      "Rappel": 0.7425742574,
+      "F1": 0.5882352941,
+      "AUC": 0.8519847924
+    },
+    "Toujours « mauvais »": {
+      "Accuracy": 0.8101503759,
+      "Précision": 0.0,
+      "Rappel": 0.0,
+      "F1": 0.0,
+      "AUC": 0.5
+    }
+  },
+  "intervalles": {
+    "Régression logistique": {
+      "AUC basse": 0.7859686485,
+      "AUC haute": 0.847088585,
+      "écart min. avec le final": 0.0222146208,
+      "écart max. avec le final": 0.046641284
+    },
+    "k-NN": {
+      "AUC basse": 0.8321796834,
+      "AUC haute": 0.8829214862,
+      "écart min. avec le final": -0.0231230005,
+      "écart max. avec le final": 0.0075340969
+    },
+    "Arbre de décision": {
+      "AUC basse": 0.7618780581,
+      "AUC haute": 0.8218910746,
+      "écart min. avec le final": 0.0383071265,
+      "écart max. avec le final": 0.0812171124
+    },
+    "Naive Bayes": {
+      "AUC basse": 0.7349324925,
+      "AUC haute": 0.8044674565,
+      "écart min. avec le final": 0.0587008892,
+      "écart max. avec le final": 0.1034062976
+    },
+    "SVM": {
+      "AUC basse": 0.8243732106,
+      "AUC haute": 0.875937655,
+      "écart min. avec le final": null,
+      "écart max. avec le final": null
+    }
+  },
+  "importance": {
+    "citric acid": 0.008928120190209287,
+    "fixed acidity": 0.017788472582757085,
+    "est_blanc": 0.018538512783993,
+    "chlorides": 0.023683122372562048,
+    "free sulfur dioxide": 0.02566332039236403,
+    "pH": 0.032705428315453366,
+    "sulphates": 0.03374204589832532,
+    "total sulfur dioxide": 0.034134869403413634,
+    "volatile acidity": 0.034520226964691855,
+    "residual sugar": 0.04380900967126877,
+    "alcohol": 0.04894615331602766,
+    "density": 0.1348452826721187
+  },
+  "par_type": {
+    "rouge": {
+      "vins": 275.0,
+      "bons": 37.0,
+      "F1": 0.6741573034,
+      "AUC": 0.9263002498
+    },
+    "blanc": {
+      "vins": 789.0,
+      "bons": 165.0,
+      "F1": 0.5700712589,
+      "AUC": 0.8261946387
+    }
+  },
+  "par_note": {
+    "3": {
+      "annoncés bons": 0.0,
+      "vins": 5
+    },
+    "4": {
+      "annoncés bons": 0.0789473684,
+      "vins": 38
+    },
+    "5": {
+      "annoncés bons": 0.0487804878,
+      "vins": 328
+    },
+    "6": {
+      "annoncés bons": 0.283095723,
+      "vins": 491
+    },
+    "7": {
+      "annoncés bons": 0.7175141243,
+      "vins": 177
+    },
+    "8": {
+      "annoncés bons": 0.92,
+      "vins": 25
+    }
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "modele": "SVM",
+  "reglages": {
+    "C": 1,
+    "gamma": 0.03
+  },
+  "seuil": 0.2719845620820495,
+  "variables": [
+    "fixed acidity",
+    "volatile acidity",
+    "citric acid",
+    "residual sugar",
+    "chlorides",
+    "free sulfur dioxide",
+    "total sulfur dioxide",
+    "density",
+    "pH",
+    "sulphates",
+    "alcohol",
+    "est_blanc"
+  ],
+  "scikit_learn": "1.10.0",
+  "test": {
+    "Accuracy": 0.8026,
+    "Précision": 0.487,
+    "Rappel": 0.7426,
+    "F1": 0.5882,
+    "AUC": 0.852
+  }
+}

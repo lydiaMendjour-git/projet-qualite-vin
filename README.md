@@ -35,6 +35,10 @@ Il existe en français et en anglais, en mode sombre et en mode clair. Le calcul
 | `app/` | Serveur local (Flask) et export du modèle vers le site |
 | `tests/` | Tests unitaires |
 
+## Ouvrir le site sans rien installer
+
+Télécharger le dépôt, puis double-cliquer sur `docs/index.html` : le site s'ouvre dans le navigateur.
+
 ## Lancer avec Docker
 
     docker build -t projet-vin .
